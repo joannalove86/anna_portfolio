@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANNA Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&family=Nanum+Gothic+Coding&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+	<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- 배경 블롭 -->
+<div class="blob-bg">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo"><span></span> Publisher</a>
+    <ul class="nav-links">
+      <li><a href="#hero"      class="active">홈</a></li>
+      <li><a href="#about">소개</a></li>
+      <li><a href="#portfolio">포트폴리오</a></li>
+      <li><a href="#contact">연락하기</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="메뉴">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- 모바일 메뉴 -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero"      onclick="closeMobile()">홈</a>
+  <a href="#about"     onclick="closeMobile()">소개</a>
+  <a href="#portfolio" onclick="closeMobile()">포트폴리오</a>
+  <a href="#contact"   onclick="closeMobile()">연락하기</a>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-layout">
+
+      <!-- 텍스트 -->
+      <div>
+        <p class="hero-eyebrow reveal">Web Publisher</p>
+        <h1 class="hero-name reveal reveal-d1">
+          안녕하세요,<br /><span>바이브 코딩 아티스트</span><br />조안나입니다.
+        </h1>
+        <p class="hero-role reveal reveal-d2">UI Publisher · Creative Coding Specialist</p>
+        <p class="hero-desc reveal reveal-d3">
+          저는 예술과 기술의 경계를 탐구하는 크리에이티브 코딩 전문가입니다.<br>생성적 디자인과 인터랙티브 미디어를 통해 추상적인 ‘바이브’를 시각적 경험으로 구현합니다.<br>코드가 하나의 캔버스가 되어, 디자인과 스토리텔링이 결합된 몰입형 디지털 환경을 만들어냅니다.
+        </p>
+        <div class="hero-btns reveal reveal-d4">
+          <a href="#portfolio" class="btn-primary">포트폴리오 보기 →</a>
+          <a href="#contact"   class="btn-outline">연락하기</a>
+        </div>
+        <div class="skill-tags reveal reveal-d5">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">jQuery</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">SCSS</span>
+          <span class="skill-tag">반응형</span>
+          <span class="skill-tag">크로스 브라우징</span>
+          <span class="skill-tag">접근성</span>
+        </div>
+      </div>
+
+      <!-- 카드 -->
+      <div class="hero-card reveal reveal-d2">
+        <div class="status-dot">현재 협업 가능</div>
+        <div class="hero-avatar">🌿</div>
+        <div style="text-align:center; margin-bottom:20px;">
+          <p style="font-size:18px; font-weight:800; color:var(--ink); letter-spacing:-.02em;">조안나</p>
+          <p style="font-size:13px; color:var(--ink-soft); margin-top:4px;">UI Publisher · 12년차</p>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <div class="stat-num">38+</div>
+            <div class="stat-label">완료 프로젝트</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">12년</div>
+            <div class="stat-label">업무 경력</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">1+</div>
+            <div class="stat-label">바이브 작품</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">열정지수</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-layout">
+
+      <!-- 왼쪽 : 소개 + 타임라인 -->
+      <div>
+        <span class="section-tag reveal">About Me</span>
+        <h2 class="section-title reveal reveal-d1">저를 <em>소개</em>할게요</h2>
+        <div class="divider reveal reveal-d1"></div>
+        <p class="section-sub reveal reveal-d2">
+          화면 속 작은 픽셀 하나하나에 의미를 담는 것을 좋아합니다.
+          디자인과 개발 사이 어딘가에서, 사람들이 실제로 편하게 쓸 수 있는
+          인터페이스를 만드는 것이 저의 일이자 즐거움입니다.
+        </p>
+        <div class="about-timeline">
+          <div class="timeline-item reveal reveal-d2">
+            <div class="tl-dot-wrap"><div class="tl-dot"></div><div class="tl-line"></div></div>
+            <div class="tl-content">
+              <p class="tl-year">2022 – 현재</p>
+              <p class="tl-title">바이브 코딩 아티스트, 퍼블리셔</p>
+              <p class="tl-desc">다양한 클라이언트의 웹·앱 퍼블리싱 및 바이브 코딩 작업</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-d3">
+            <div class="tl-dot-wrap"><div class="tl-dot"></div><div class="tl-line"></div></div>
+            <div class="tl-content">
+              <p class="tl-year">2011 – 2021</p>
+              <p class="tl-title">퍼블리셔</p>
+              <p class="tl-desc">기업 웹사이트, 쇼핑몰 퍼블리싱 / 반응형·접근성 개선</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-d4">
+            <div class="tl-dot-wrap"><div class="tl-dot"></div></div>
+            <div class="tl-content">
+              <p class="tl-year">2007 - 2010</p>
+              <p class="tl-title">디자이너, 웹디자이너</p>
+              <p class="tl-desc">그래픽 디자인, 웹디자인</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 오른쪽 : 스킬 바 -->
+      <div>
+        <span class="section-tag reveal">Skills</span>
+        <h2 class="section-title reveal reveal-d1">기술 <em>스택</em></h2>
+        <div class="divider reveal reveal-d1"></div>
+        <div class="skill-bars">
+          <div class="skill-bar-item reveal reveal-d2" data-pct="95">
+            <div class="skill-bar-header"><span class="skill-bar-name">HTML5 / 시맨틱 마크업</span><span class="skill-bar-pct">95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-bar-item reveal reveal-d3" data-pct="92">
+            <div class="skill-bar-header"><span class="skill-bar-name">CSS3 / SCSS / 반응형</span><span class="skill-bar-pct">92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-bar-item reveal reveal-d3" data-pct="85">
+            <div class="skill-bar-header"><span class="skill-bar-name">jQuery / JavaScript</span><span class="skill-bar-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-bar-item reveal reveal-d4" data-pct="80">
+            <div class="skill-bar-header"><span class="skill-bar-name">크로스 브라우징 / 접근성</span><span class="skill-bar-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-bar-item reveal reveal-d4" data-pct="75">
+            <div class="skill-bar-header"><span class="skill-bar-name">Figma / 디자인 협업</span><span class="skill-bar-pct">75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-bar-item reveal reveal-d5" data-pct="70">
+            <div class="skill-bar-header"><span class="skill-bar-name">Git / 버전 관리</span><span class="skill-bar-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PORTFOLIO ══════════ -->
+<section id="portfolio">
+  <div class="container">
+    <span class="section-tag reveal">Portfolio</span>
+    <h2 class="section-title reveal reveal-d1">작업 <em>모음</em></h2>
+    <div class="divider reveal reveal-d1"></div>
+
+    <!-- 탭 -->
+    <div class="tab-bar reveal reveal-d2">
+      <button class="tab-btn active" data-tab="vibe">🎨 바이브 코딩</button>
+      <button class="tab-btn" data-tab="port">💼 포트폴리오</button>
+    </div>
+
+    <!-- 바이브 코딩 탭 -->
+    <div class="tab-panel active" id="tab-vibe">
+      <div class="cards-grid">
+
+        <div class="portfolio-card reveal">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-mint"></div>
+            <div class="card-thumb-icon">📰</div>
+            <span class="card-badge">Dark Mode</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">Canvas</span><span class="card-tag">JS</span><span class="card-tag">애니메이션</span></div>
+            <h3 class="card-title">newsLetter</h3>
+            <p class="card-desc">매일 아침, 혹은 퇴근길에 딱 원하는 시간에 맞춰 내가 고른 뉴스만 깔끔하게 개인 맞춤형 뉴스 큐레이터</p>
+            <a href="https://newsletter.joannalove86.workers.dev/" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <!-- <div class="portfolio-card reveal reveal-d1">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-teal"></div>
+            <div class="card-thumb-icon">✨</div>
+            <span class="card-badge">Experiment</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">CSS</span><span class="card-tag">Clip-path</span><span class="card-tag">Motion</span></div>
+            <h3 class="card-title">Morphing Shapes</h3>
+            <p class="card-desc">CSS clip-path 애니메이션으로 구현한 유기적 형태 변환 실험. 마우스 인터랙션에 반응하는 쉐이프 모핑.</p>
+            <a href="#" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d2">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-sage"></div>
+            <div class="card-thumb-icon">🌿</div>
+            <span class="card-badge">UI Kit</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">SCSS</span><span class="card-tag">BEM</span><span class="card-tag">컴포넌트</span></div>
+            <h3 class="card-title">Mint UI Components</h3>
+            <p class="card-desc">민트 테마 기반의 재사용 가능한 UI 컴포넌트 라이브러리. 버튼, 카드, 폼 등 30+ 컴포넌트 포함.</p>
+            <a href="#" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d1">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-deep"></div>
+            <div class="card-thumb-icon">🎵</div>
+            <span class="card-badge">Vibe</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">JS</span><span class="card-tag">Web Audio</span><span class="card-tag">SVG</span></div>
+            <h3 class="card-title">Neon Equalizer</h3>
+            <p class="card-desc">Web Audio API와 SVG를 활용한 실시간 이퀄라이저 시각화. 드래그로 주파수 대역을 조절하는 인터랙션.</p>
+            <a href="#" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d2">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-ocean"></div>
+            <div class="card-thumb-icon">🌙</div>
+            <span class="card-badge">Dark Mode</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">CSS Variables</span><span class="card-tag">JS</span></div>
+            <h3 class="card-title">Cosmic Dashboard</h3>
+            <p class="card-desc">CSS Custom Properties를 활용한 다크/라이트 모드 전환 대시보드. 우주 테마의 데이터 시각화 UI.</p>
+            <a href="#" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d3">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-forest"></div>
+            <div class="card-thumb-icon">📱</div>
+            <span class="card-badge">Mobile</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">터치이벤트</span><span class="card-tag">Swipe</span><span class="card-tag">PWA</span></div>
+            <h3 class="card-title">Swipe Story Card</h3>
+            <p class="card-desc">터치 스와이프로 넘기는 스토리 카드 컴포넌트. Tinder 스타일 드래그 인터랙션을 바닐라 JS로 구현.</p>
+            <a href="#" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+
+    <!-- 포트폴리오 탭 -->
+    <div class="tab-panel" id="tab-port">
+      <div class="cards-grid">
+
+        <div class="portfolio-card reveal">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-teal"></div>
+            <div class="card-thumb-icon">🏢</div>
+            <span class="card-badge">기업사이트</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">HTML</span><span class="card-tag">반응형</span><span class="card-tag">jQuery</span></div>
+            <h3 class="card-title">소셜공감</h3>
+            <p class="card-desc">기업형 소개 홈페이지</p>
+            <a href="https://www.notion.so/cb960fb9b3014a98bf0983e8bfbba660" target="_blank" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d1">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-deep"></div>
+            <div class="card-thumb-icon">🛍️</div>
+            <span class="card-badge">쇼핑몰</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">HTML</span><span class="card-tag">반응형</span><span class="card-tag">jQuery</span></div>
+            <h3 class="card-title">그린라이프몰</h3>
+            <p class="card-desc">B2B 기업 메인 홈페이지 전체 퍼블리싱. WCAG 2.1 접근성 기준 준수 및 반응형 대응 완료.</p>
+            <a  href="https://www.notion.so/f6d8bdcc21994d948cc371c37d64f274" target="_blank" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d2">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-mint"></div>
+            <div class="card-thumb-icon">🛍️</div>
+            <span class="card-badge">쇼핑몰</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><<span class="card-tag">HTML</span><span class="card-tag">반응형</span><span class="card-tag">jQuery</span></div>
+            <h3 class="card-title">가스공사 복지몰</h3>
+            <p class="card-desc">가스공사 복지몰 b2b  쇼핑몰</p>
+            <a  href="https://www.notion.so/fc477f6c8d154666b765bbe0019dc431" target="_blank" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d1">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-sage"></div>
+           <div class="card-thumb-icon">🏢</div>
+            <span class="card-badge">기업사이트</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">HTML</span><span class="card-tag">jQuery</span></div>
+            <h3 class="card-title">사내 ERP</h3>
+            <p class="card-desc">사내 관리자 페이지</p>
+            <a href="https://www.notion.so/ERP-2ec0909011b144018c3367f04fde81ea" target="_blank"class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d2">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-ocean"></div>
+            <div class="card-thumb-icon">🏢</div>
+            <span class="card-badge">기업사이트</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">Chart.js</span><span class="card-tag">jQuery</span></div>
+            <h3 class="card-title">소셜공감 회사소개</h3>
+            <p class="card-desc">회사소개 홈페이지</p>
+            <a href="https://www.notion.so/16ec948210114b5e9eb0e49b19b8f4a4" target="_blank"class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d3">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-forest"></div>
+            <div class="card-thumb-icon">🎓</div>
+            <span class="card-badge">교육</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">jQuery</span><span class="card-tag">반응형</span></div>
+            <h3 class="card-title">공유다</h3>
+            <p class="card-desc">배달대행 플랫폼 사이트</p>
+            <a href="https://www.notion.so/2ba207e728b145619eb16ab2162d34cd" target="_blank" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="portfolio-card reveal reveal-d3">
+          <div class="card-thumb">
+            <div class="card-thumb-bg thumb-forest"></div>
+             <div class="card-thumb-icon">📱</div>
+            <span class="card-badge">키오스크</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span class="card-tag">jQuery</span><span class="card-tag">터치</span></div>
+            <h3 class="card-title">진에어키오스크</h3>
+            <p class="card-desc">여행사 진에어 키오스크 화면</p>
+            <a hhref="https://www.notion.so/6e2bb662a5ac45a1b8372b795e3cd98b" target="_blank" class="card-link">자세히 보기 <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ CONTACT ══════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- 왼쪽 -->
+      <div>
+        <span class="section-tag reveal">Contact</span>
+        <h2 class="section-title reveal reveal-d1">함께<br /><em>만들어요</em></h2>
+        <div class="divider reveal reveal-d1"></div>
+        <p class="section-sub reveal reveal-d2">
+          프로젝트 문의, 협업 제안 모두 환영합니다.<br />
+          빠른 시일 내에 회신드릴게요. 🌿
+        </p>
+        <div class="contact-info-items">
+          <div class="contact-info-item reveal reveal-d2">
+            <div class="ci-icon">📧</div>
+            <div><p class="ci-label">이메일</p><p class="ci-value">joannalove86@gmail.com</p></div>
+          </div>
+          <div class="contact-info-item reveal reveal-d3">
+            <div class="ci-icon">📍</div>
+            <div><p class="ci-label">위치</p><p class="ci-value">인천, 대한민국</p></div>
+          </div>
+          <div class="contact-info-item reveal reveal-d4">
+            <div class="ci-icon">⏰</div>
+            <div><p class="ci-label">응답 시간</p><p class="ci-value">평일 24시간 이내</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 오른쪽 : 폼 -->
+      <div class="contact-form reveal reveal-d2">
+        <p class="form-title">✉️ 메시지 보내기</p>
+
+        <div id="formWrap">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fname">이름 <span>*</span></label>
+              <input class="form-input" type="text" id="fname" placeholder="홍길동" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="femail">이메일 <span>*</span></label>
+              <input class="form-input" type="email" id="femail" placeholder="email@example.com" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="ftype">문의 유형</label>
+            <select class="form-select" id="ftype">
+              <option value="">선택해 주세요</option>
+              <option value="project">프로젝트 의뢰</option>
+              <option value="collab">협업 제안</option>
+              <option value="vibe">바이브 코딩 문의</option>
+              <option value="etc">기타 문의</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fsubject">제목 <span>*</span></label>
+            <input class="form-input" type="text" id="fsubject" placeholder="문의 제목을 입력해 주세요" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fmsg">메시지 <span>*</span></label>
+            <textarea class="form-textarea" id="fmsg" placeholder="프로젝트 내용, 일정, 예산 등을 자유롭게 적어 주세요."></textarea>
+          </div>
+
+          <button class="btn-primary form-submit" id="formSubmit" type="button">
+            보내기 →
+          </button>
+        </div>
+
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <p class="success-msg">메시지가 전송되었습니다!<br />빠른 시일 내에 연락드릴게요 🌿</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-inner">
+    <p class="footer-logo">🌿 Publisher</p>
+    <p class="footer-copy">© 2025 Joanna. Made with <span class="footer-heart">♥</span> ANNA</p>
+  </div>
+</footer>
+
+<!-- ══════════ SCRIPT ══════════ -->
+<script>
+  
+</script>
+</body>
+</html>
